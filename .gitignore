@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment & secrets
+.env
+**/.env
+src/config/config.json
+**/src/config/config.json
+
+# Logs
+combined.log
+**/combined.log
+
+# Local tooling / OS metadata
+.kilo/
+**/.kilo/
+.github/modernize/.runtime/
+**/.github/modernize/.runtime/
+.DS_Store
+**/.DS_Store
